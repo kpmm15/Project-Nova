@@ -1,5 +1,5 @@
 const config = {
   appName: "Project Nova",
-  environment: "development",
+  environment: "production",
   gateway: "none"
 };
